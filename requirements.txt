@@ -1,0 +1,8 @@
+opencv-python-headless
+scikit-image
+pandas
+matplotlib
+torch
+ollama
+imageio
+numpy

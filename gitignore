@@ -1,0 +1,20 @@
+# Generated dataset (regenerate with: python make_dataset.py)
+nuclei_dataset/
+
+# Trained model checkpoints (large binary; regenerate via task3_unet.py)
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+venv/
+.venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
